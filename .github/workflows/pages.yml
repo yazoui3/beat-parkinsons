@@ -204,7 +204,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $testOut = 'build/parkinsons-oracle/ci-tests'
           New-Item -ItemType Directory -Path "$testOut/units", "$testOut/bin" -Force | Out-Null
-          foreach ($t in @('compat.tests.lpr', 'graph.tests.lpr', 'presentation.tests.lpr', 'selection.tests.lpr', 'rubric.tests.lpr', 'ingredients.tests.lpr', 'recipes.tests.lpr')) {
+          foreach ($t in @('compat.tests.lpr', 'graph.tests.lpr', 'presentation.tests.lpr', 'selection.tests.lpr', 'rubric.tests.lpr', 'confidence.tests.lpr', 'ingredients.tests.lpr', 'recipes.tests.lpr')) {
             & $env:FPC -Mdelphi -Sa -Cr -Co -Ci -gl `
               -Fuexperiments/tools/parkinsons-oracle `
               -Fuexperiments/tools/vendor/wfc/src `

@@ -6,7 +6,7 @@
 # - Verifies Free Pascal (fpc)
 # - Builds the pinned SHA-256-verified pas2js 3.3.1 browser compiler under build/
 # - Builds the Nyx web bundle (app.js, oracle.css, recipes.json, graph.json, thumbnails)
-# - Optionally compiles and runs all 7 strict portability unit tests
+# - Optionally compiles and runs all 8 strict portability unit tests
 #
 # Note: The local SQLite FTS5 / MCP stdio server binary (parkinsons-oracle.exe)
 # currently targets Windows winsqlite3.dll; see README.md for details.
@@ -37,7 +37,7 @@ Options:
   --skip-submodules   Skip git submodule initialization
   --skip-pas2js       Skip building the pinned pas2js 3.3.1 compiler
   --skip-web          Skip building the Nyx web bundle and embed assets
-  --run-tests         Compile and run all 7 strict portability unit tests
+  --run-tests         Compile and run all 8 strict portability unit tests
   -h, --help          Show this help message
 EOF
 }
@@ -226,6 +226,7 @@ if [[ "${RUN_TESTS}" -eq 1 ]]; then
       presentation.tests.lpr \
       selection.tests.lpr \
       rubric.tests.lpr \
+      confidence.tests.lpr \
       ingredients.tests.lpr \
       recipes.tests.lpr; do
       echo "  -> ${test_src}"

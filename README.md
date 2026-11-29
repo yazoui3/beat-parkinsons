@@ -155,11 +155,11 @@ Start the local web workbench (http://127.0.0.1:8795/):
 #   macOS:         brew install fpc
 
 # Initialize submodules, build pinned SHA-256-verified pas2js 3.3.1,
-# build the Nyx web bundle & embed assets, and run all 7 strict unit test suites:
+# build the Nyx web bundle & embed assets, and run all 8 strict unit test suites:
 ./scripts/bootstrap.sh --run-tests
 ```
 
-> **Platform note:** All 7 strict portability unit tests, the pinned `pas2js 3.3.1` compiler, the WFC/recipe/graph generators, the complete Nyx web bundle, and the Python literature collectors run natively on **Windows, Linux, and macOS**. The local SQLite FTS5 / MCP stdio server executable (`parkinsons-oracle.exe`) currently links Windows `winsqlite3.dll` and Win32 directory APIs; cross-platform SQLite/POSIX support is a welcome contribution area.
+> **Platform note:** All 8 strict portability unit tests, the pinned `pas2js 3.3.1` compiler, the WFC/recipe/graph generators, the complete Nyx web bundle, and the Python literature collectors run natively on **Windows, Linux, and macOS**. The local SQLite FTS5 / MCP stdio server executable (`parkinsons-oracle.exe`) currently links Windows `winsqlite3.dll` and Win32 directory APIs; cross-platform SQLite/POSIX support is a welcome contribution area.
 
 ### 3. Quick Start for Coding Agents
 

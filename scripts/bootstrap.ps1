@@ -259,6 +259,7 @@ if ($RunTests) {
             'presentation.tests.lpr',
             'selection.tests.lpr',
             'rubric.tests.lpr',
+            'confidence.tests.lpr',
             'ingredients.tests.lpr',
             'recipes.tests.lpr'
         )) {
